@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchkit-kr"
+version = "0.1.0"
+description = "Decision-support calculators for equity research: claim grading, scenarios, risk ranking, moat scorecards and loss-budget sizing. No buy/sell signals."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Natural Language :: Korean",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+researchkit = "researchkit.__main__:main"
+
+[tool.setuptools]
+packages = ["researchkit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

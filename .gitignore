@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+# 개인 데이터와 키는 절대 커밋하지 않음
+local/
+.env
+*.key
+data/private/
